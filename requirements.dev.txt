@@ -1,1 +1,1 @@
-inmanta-dev-dependencies==2.224.0
+inmanta-dev-dependencies==2.225.0
